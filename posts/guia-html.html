@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia rápido de HTML para quem nunca programou - Hello Dev</title>
+</head>
+<body>
+    <article>
+        <header>
+            <h1>Guia rápido de HTML para quem nunca programou</h1>
+            <h2>Entenda cada marcação e comece a criar suas páginas</h2>
+            <hr>
+        </header>
+
+        <p>
+            Se você está começando no mundo da programação, o 
+            <strong>HTML</strong> (<abbr title="HyperText Markup Language">HTML</abbr>)
+            é o primeiro passo para criar qualquer site.  
+            Este guia reúne as principais <mark>tags</mark> que todo iniciante deve conhecer,
+            com exemplos práticos para você testar agora mesmo.
+        </p>
+
+        <h3>🧱 Estrutura básica do HTML</h3>
+        <p>Todo documento começa assim:</p>
+        <blockquote>
+            <code>
+                &lt;!DOCTYPE html&gt;<br>
+                &lt;html lang="pt-br"&gt;<br>
+                &nbsp;&nbsp;&lt;head&gt;...&lt;/head&gt;<br>
+                &nbsp;&nbsp;&lt;body&gt;...&lt;/body&gt;<br>
+                &lt;/html&gt;
+            </code>
+        </blockquote>
+        <ul>
+            <li><strong>&lt;!DOCTYPE html&gt;</strong> – Informa ao navegador que estamos usando HTML5.</li>
+            <li><strong>&lt;html&gt;</strong> – Tag raiz que envolve toda a página.</li>
+            <li><strong>&lt;head&gt;</strong> – Metadados (título, codificação, responsividade).</li>
+            <li><strong>&lt;body&gt;</strong> – Onde fica todo o conteúdo visível.</li>
+        </ul>
+
+        <h3>🏷️ Títulos e textos</h3>
+        <ol>
+            <li><mark>&lt;h1&gt;...&lt;/h1&gt;</mark> até <mark>&lt;h6&gt;...&lt;/h6&gt;</mark> – Títulos de maior (<sub>1</sub>) a menor importância (<sup>6</sup>).</li>
+            <li><mark>&lt;p&gt;</mark> – Cria parágrafos de texto.</li>
+            <li><mark>&lt;strong&gt;</mark> – Texto em <strong>negrito</strong> semântico.</li>
+            <li><mark>&lt;i&gt;</mark> – Texto em <i>itálico</i>.</li>
+            <li><mark>&lt;u&gt;</mark> – <u>Sublinha</u> o texto.</li>
+            <li><mark>&lt;mark&gt;</mark> – Destaca como se fosse um marca-texto.</li>
+            <li><mark>&lt;small&gt;</mark> – Mostra o texto em tamanho menor.</li>
+            <li><mark>&lt;del&gt;</mark> – Indica <del>informação removida</del> ou desatualizada.</li>
+        </ol>
+
+        <h3>🔗 Links e abreviações</h3>
+        <ul>
+            <li>
+                <mark>&lt;a&gt;</mark> – Cria links para outras páginas.  
+                Exemplo: 
+                <code>&lt;a href="https://developer.mozilla.org" target="_blank"&gt;MDN&lt;/a&gt;</code>
+            </li>
+            <li>
+                <mark>&lt;abbr&gt;</mark> – Define uma abreviação.  
+                Exemplo:
+                <code>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</code>
+            </li>
+        </ul>
+
+        <h3>📋 Listas</h3>
+        <p>Para organizar itens:</p>
+        <ul>
+            <li><mark>&lt;ol&gt;</mark> – Lista ordenada (numerada).</li>
+            <li><mark>&lt;ul&gt;</mark> – Lista não ordenada (com marcadores).</li>
+            <li><mark>&lt;li&gt;</mark> – Cada item da lista.</li>
+        </ul>
+
+        <blockquote>
+            <code>
+                &lt;ol&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;Aprender HTML&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;Praticar&lt;/li&gt;<br>
+                &lt;/ol&gt;
+            </code>
+        </blockquote>
+
+        <h3>💡 Citações e divisões</h3>
+        <ul>
+            <li><mark>&lt;blockquote&gt;</mark> – Citação em bloco.</li>
+            <li><mark>&lt;hr&gt;</mark> – Linha horizontal para separar seções.</li>
+        </ul>
+
+        <blockquote>
+            <code>
+                &lt;blockquote&gt;“Estudar um pouco todo dia faz diferença!”&lt;/blockquote&gt;
+            </code>
+        </blockquote>
+
+        <h3>🔬 Subscrito e sobrescrito</h3>
+        <ul>
+            <li><mark>&lt;sub&gt;</mark> – Texto em posição inferior (ex.: H<sub>2</sub>O).</li>
+            <li><mark>&lt;sup&gt;</mark> – Texto em posição superior (ex.: x<sup>2</sup>).</li>
+        </ul>
+
+        <h3>🎨 A tag &lt;font&gt; (obsoleta)</h3>
+        <p>
+            Antes era usada para definir cor e tamanho, mas hoje é substituída pelo CSS.  
+            Exemplo: <code>&lt;font color="blue"&gt;Texto azul&lt;/font&gt;</code>
+        </p>
+
+        <h3>⚡ Exemplo prático com várias tags</h3>
+        <blockquote>
+            <code>
+                &lt;h1&gt;Meu Primeiro Site&lt;/h1&gt;<br>
+                &lt;p&gt;Feito com &lt;strong&gt;HTML&lt;/strong&gt; e muita &lt;i&gt;curiosidade&lt;/i&gt;!&lt;/p&gt;<br>
+                &lt;ol&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;Estudar &lt;mark&gt;tags&lt;/mark&gt;&lt;/li&gt;<br>
+                &nbsp;&nbsp;&lt;li&gt;Praticar &lt;u&gt;todo dia&lt;/u&gt;&lt;/li&gt;<br>
+                &lt;/ol&gt;<br>
+                &lt;p&gt;Fórmula da água: H&lt;sub&gt;2&lt;/sub&gt;O&lt;/p&gt;<br>
+                &lt;p&gt;&lt;font color="blue"&gt;Texto azul&lt;/font&gt;&lt;/p&gt;
+            </code>
+        </blockquote>
+
+        <footer>
+            <hr>
+            <small>
+                Post criado para o desafio da <a href="https://www.dio.me" target="_blank">DIO</a> •
+                Código no <a href="https://github.com/digitalinnovationone/trilha-html-modulo-1" target="_blank">GitHub</a>
+            </small>
+        </footer>
+    </article>
+</body>
+</html>
