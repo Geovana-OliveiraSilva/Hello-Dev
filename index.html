@@ -1,18 +1,27 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hello Dev - Blog de Programação</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="assets/favicon-HelloDev.png">
 </head>
-<body>
-    <header>
-        <h1>Hello Dev</h1>
-        <h2>Compartilhando aprendizados de programação 💻</h2>
-        <hr>
-    </header>
 
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="assets/logo-HelloDev.png" alt="Hello Dev Logo">
+            <h1>Hello Dev</h1> 
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Início</a>
+        </nav>
+    </header>
     <main>
+        <h2>Compartilhando aprendizados de programação 💻</h2>
         <section>
             <h3>📌 Últimos Posts</h3>
             <ul>
@@ -20,13 +29,17 @@
                     <a href="posts/guia-html.html"><strong>Guia rápido de HTML para quem nunca programou</strong></a>
                     <small> - publicado em <time datetime="2025-09-20">20/09/2025</time></small>
                 </li>
+                <li><a href="posts/diferenca-front-back-full.html"><strong>Entendendo as Diferenças entre Frontend,
+                            Backend e Fullstack</strong></a>
+                    <small> - publicado em <time datetime="2025-09-26">26/09/2025</time></small>
+                </li>
             </ul>
         </section>
     </main>
 
     <footer>
-        <hr>
-        <p><small>© 2025 Hello Dev •</small></p>
+        <small>© 2025 Hello Dev •</small>
     </footer>
 </body>
+
 </html>
